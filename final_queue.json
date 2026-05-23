@@ -1,0 +1,46 @@
+[
+  {
+    "ticket_id": "T-1001",
+    "category": "billing_issue",
+    "priority": "high",
+    "reason": "double charge",
+    "suggested_reply": "We'll help reverse the charge",
+    "route_to": "payments_queue",
+    "confidence": 0.9,
+    "final_route_to": "payments_queue",
+    "was_overridden": false
+  },
+  {
+    "ticket_id": "T-1002",
+    "category": "account_access",
+    "priority": "urgent",
+    "reason": "invalid credentials",
+    "suggested_reply": "Try re-resetting password",
+    "route_to": "trust_and_access_queue",
+    "confidence": 0.95,
+    "final_route_to": "trust_and_access_queue",
+    "was_overridden": false
+  },
+  {
+    "ticket_id": "T-1003",
+    "category": "product_how_to",
+    "priority": "normal",
+    "reason": "transaction history",
+    "suggested_reply": "Check the FAQ section",
+    "route_to": "general_support_queue",
+    "confidence": 0.8,
+    "final_route_to": "general_support_queue",
+    "was_overridden": false
+  },
+  {
+    "ticket_id": "T-1004",
+    "category": "bug_report",
+    "priority": "high",
+    "reason": "app crash",
+    "suggested_reply": "Uninstall and reinstall",
+    "route_to": "technical_queue",
+    "confidence": 0.9,
+    "final_route_to": "technical_queue",
+    "was_overridden": false
+  }
+]

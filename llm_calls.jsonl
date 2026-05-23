@@ -1,0 +1,1 @@
+{"stage": "TRIAGE_PREDICT", "timestamp": "2026-05-23T07:54:34.298706Z", "provider": "groq", "model": "llama-3.3-70b-versatile", "prompt_hash": "a4fc6c7ad111ad99e14a4cccb5df57b35a245c697afad8b592317bb0c4e439b3", "input_artifacts": ["tickets.json", "triage_config.json"], "output_artifact": "triage_predictions.json"}
